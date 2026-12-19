@@ -40,6 +40,9 @@ dl div{gap:16px;padding:22px 0;border-top:1px solid;font-size:clamp(16px,1.36vw,
 dl{border-bottom:1px solid;margin-bottom:28px}
 dd{white-space:nowrap}
 section p{max-width:40ch;line-height:1.75}
+.promo strong{white-space:nowrap;font-weight:800}
+.race .promo strong,.classic .promo strong{color:var(--accent)}
+.studio .promo strong{text-decoration:underline;text-underline-offset:4px}
 .numbers{display:grid;justify-items:start;margin-top:22px;gap:6px;font-size:19px}
 footer{padding:30px var(--edge);border-top:1px solid;font-size:14px}
 #works{scroll-margin-top:15vh}
@@ -47,7 +50,7 @@ footer{padding:30px var(--edge);border-top:1px solid;font-size:14px}
 .race .cover:after{content:"";background:linear-gradient(90deg,#080909f5,#070807aa 36%,transparent 79%),linear-gradient(#040504bb,transparent 27%,transparent 61%,#090a0afc)}
 .race .scene{width:82%;left:auto;mask-image:linear-gradient(90deg,transparent,#000 23%)}
 .race .cover{background:#080909}
-.race .brand,.race h1{font-family:Russo;text-transform:uppercase;transform:skew(-11deg);transform-origin:left;letter-spacing:-.06em}
+.race .brand,.race h1{font-family:Russo;transform:skew(-11deg);transform-origin:left;letter-spacing:-.06em}
 .race .brand{font-size:26px}
 .race .brand:before,.race .eyebrow:before{content:"";display:inline-block;width:36px;height:.76em;background:repeating-linear-gradient(90deg,var(--accent) 0 8px,transparent 8px 12px)}
 .race .eyebrow:before{transform:skew(-18deg);height:14px}
@@ -87,7 +90,7 @@ footer{padding:30px var(--edge);border-top:1px solid;font-size:14px}
 /* Ретро */
 .classic header{color:#ffedc9;background:#28120f;padding:0 5vw;border:10px solid var(--paper)}
 .classic .cover:after{content:"";background:linear-gradient(#130806c9,#230d0759 45%,#190b08e6);outline:1px solid #ffecc682;outline-offset:-10px}
-.classic .brand{font-size:28px;text-transform:uppercase;letter-spacing:.04em}
+.classic .brand{font-size:28px;letter-spacing:.04em}
 .classic .brand:before,.classic .brand:after{content:"✦";font-size:.56em;vertical-align:middle;margin:0 10px}
 .classic .intro{text-align:center;padding:32px 0}
 .classic .eyebrow{justify-content:center}
